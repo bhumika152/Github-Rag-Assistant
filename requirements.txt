@@ -1,0 +1,8 @@
+streamlit
+google-generativeai
+requests
+gitpython
+python-dotenv
+numpy
+tiktoken
+pathspec
